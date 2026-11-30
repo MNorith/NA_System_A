@@ -1,0 +1,18 @@
+name: rachhann
+
+services:
+  admin:
+    build:
+      context: ./admin
+      dockerfile: Dockerfile
+    container_name: Rachhann-admin
+    ports:
+      - "8021:80"
+
+  client:
+    build:
+      context: ./client
+      dockerfile: dockerfile
+    container_name: Rachhann-client
+    ports:
+      - "8022:80"

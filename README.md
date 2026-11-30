@@ -1,2 +1,2 @@
-# NA_System_
-Norith e20221388
+# NA_GTR_A
+CHEAL RACHHANN e20221244
