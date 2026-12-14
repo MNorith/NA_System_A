@@ -7,7 +7,7 @@ services:
       dockerfile: Dockerfile
     container_name: admin
     ports:
-      - "8082:80"
+      - "8072:80"
 
   client:
     build:
@@ -15,7 +15,7 @@ services:
       dockerfile: Dockerfile
     container_name: client
     ports:
-      - "8081:80"
+      - "8071:80"
 
   api:
     build:
@@ -24,3 +24,9 @@ services:
     container_name: api
     ports:
       - "8000:8000"
+  fastapi:
+    build:
+      context: .
+      dockerfile: fastapi/Dockerfile
+    ports:
+        - "8075:8000"
