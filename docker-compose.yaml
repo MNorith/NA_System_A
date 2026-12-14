@@ -7,7 +7,7 @@ services:
       dockerfile: Dockerfile
     container_name: Rachhann-admin
     ports:
-      - "8021:80"
+      - "8071:80"
 
   client:
     build:
@@ -15,11 +15,11 @@ services:
       dockerfile: dockerfile
     container_name: Rachhann-client
     ports:
-      - "8022:80"
+      - "8072:80"
   fastapi:
     build:
       context: .
       dockerfile: fastapi/Dockerfile
     container_name: fastapi
     ports:
-      - "1244:8000"
+      - "8073:8000"

@@ -4,7 +4,7 @@ app = FastAPI()
 
 @app.get("/")
 async def root():
-    return {"message": "CHEAL RACHHANN e20221244"}
+    return {"message": "Meng Channorith e20221388"}
 
 @app.post("/")
 async def root(name: str, age: int):
