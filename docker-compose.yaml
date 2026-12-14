@@ -11,8 +11,8 @@ services:
 
   client:
     build:
-      context: ./clienta
-      dockerfile: dockerfile
+      context: ./client
+      dockerfile: Dockerfile
     container_name: Rachhann-client
     ports:
       - "8072:80"
@@ -23,3 +23,15 @@ services:
     container_name: fastapi
     ports:
       - "8073:8000"
+    working_dir: /fastapi
+    volumes:
+      - ./fastapi:/fastapi
+    command:
+      - fastapi
+      - run
+      - main.py
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --reload
