@@ -1,11 +1,11 @@
-name: rachhann
+name: na_mnorith
 
 services:
   admin:
     build:
       context: ./admin
       dockerfile: Dockerfile
-    container_name: Rachhann-admin
+    container_name: na_mnorith-admin
     ports:
       - "8071:80"
 
@@ -13,14 +13,14 @@ services:
     build:
       context: ./client
       dockerfile: Dockerfile
-    container_name: Rachhann-client
+    container_name: na_mnorith-client
     ports:
       - "8072:80"
   fastapi:
     build:
       context: .
       dockerfile: fastapi/Dockerfile
-    container_name: fastapi
+    container_name: na_mnorith-fastapi
     ports:
       - "8073:8000"
     working_dir: /fastapi
